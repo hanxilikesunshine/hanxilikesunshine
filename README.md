@@ -2,8 +2,8 @@
 
 <p align="left">
   <a href="https://unitn.it"><img src="https://img.shields.io/badge/PhD%20Researcher-University%20of%20Trento-003366?style=flat-square&logo=academic-pages&logoColor=white" alt="University of Trento" /></a>
-  <a href="https://github.com"><img src="https://img.shields.io/badge/Lab-ULTRa%20Lab-1F2937?style=flat-square&logo=github&logoColor=white" alt="ULTRa Lab" /></a>
-  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/Focus-Medical%20Image%20Computing-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /></a>
+  <a href="https://sites.google.com/view/drlibertariodemi/home?authuser=0"><img src="https://img.shields.io/badge/Lab-ULTRa%20Lab-1F2937?style=flat-square&logo=github&logoColor=white" alt="ULTRa Lab" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Focus-Medical%20Image%20Computing-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /></a>
 </p>
 
 I am a PhD Researcher at the **ULTRa Lab**, University of Trento (Italy), working at the intersection of **deep learning** and **medical image computing**. 
@@ -31,9 +31,8 @@ My core research focuses on **Lung Ultrasound (LUS)** — aiming to make AI mode
 ### 📬 Connect with Me
 
 <p align="left">
-  <a href="mailto:xi.han@unitn.it"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://scholar.google.com"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:xi.han@unitn.it"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> 
+  <!-- <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
 </p>
 
 ---
